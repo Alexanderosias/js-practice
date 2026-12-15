@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Calculator</title>
+
+  <style>
+    .result {
+      color: black;
+    }
+
+    .error-message {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <p>Amazon Shipping Calculator</p>
+  <p>Orders under $40 = +$10 shipping.</p>
+  <p>Orders over $40 = Free shipping.</p>
+  <input class="cost-input" onkeydown="handleKeyDown(event)" type="number" placeholder="Cost of order">
+  <button onclick="calculateCost();">Calculate</button>
+  <button onclick="clearInput();">Clear</button>
+  <p class="result"></p>
+  <p class="error-message"></p>
+  <script>
+    function calculateCost() {
+      const cost = Number(document.querySelector('.cost-input').value);
+      const orderCost = cost * 100;
+      const result = document.querySelector('.result');
+
+      if (orderCost < 0) {
+        document.querySelector('.error-message').innerHTML = 'Error: cost cannot be less than $0';
+        return;
+      }
+      document.querySelector('.error-message').innerHTML = '';
+      if (orderCost <= 4000 && orderCost > 0) {
+        result.innerHTML = 'Total Cost: ' + '$' + ((orderCost + 1000) / 100);
+      } else if (orderCost > 4000) {
+        result.innerHTML = 'Total Cost: ' + '$' + ((orderCost) / 100);
+      } 
+    }
+
+    function handleKeyDown(event) {
+      if (event.key === 'Enter') {
+        calculateCost();
+      }
+    }
+
+    function clearInput() {
+      document.querySelector('.error-message').innerHTML = '';
+      document.querySelector('.result').innerHTML = '';
+      document.querySelector('.cost-input').value = '';
+    }
+  </script>
+</body>
+</html>

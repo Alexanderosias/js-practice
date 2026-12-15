@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List</title>
+
+  <style>
+    body {
+      font-family: Arial;
+    }
+  </style>
+</head>
+<body>
+  <p>Todo List Practice 1</p>
+  <input placeholder="Todo name" class="to-do-list-input">
+  <button onclick="addToList()">Add</button>
+  <script>
+    const todoArray = [];
+
+    function addToList() {
+      const todoInput = document.querySelector('.to-do-list-input');
+      let name = todoInput.value;
+      todoArray.push(name);
+      console.log(todoArray);
+      todoInput.value = ''; 
+    }
+  </script>
+</body>
+</html>

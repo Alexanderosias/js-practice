@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Among Us</title>
+</head>
+<style>
+  html {
+    background-color: lightblue;
+  }
+
+  body {
+    margin-top: 100px;
+  }
+
+  main {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  main>div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+  }
+
+  .main-body {
+    height: 260px;
+    width: 200px;
+    border-style: solid;
+    border-width: 2px 2px 0 2px;
+    border-color: rgba(0, 0, 0, 0.281);
+    border-radius: 100px 100px 10px 10px;
+    box-shadow: 10px -5px 10px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 4;
+  }
+
+  .blue-mb {
+    background-color: blue;
+  }
+
+  .red-mb {
+    background-color: red;
+  }
+
+  .orangered-mb {
+    background-color: orangered;
+  }
+
+  .helmet {
+    display: flex;
+    background-color: rgb(202, 235, 248);
+    height: 80px;
+    width: 150px;
+    border-radius: 40px;
+    margin-top: 60px;
+    transform: translateX(70px);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+  }
+
+  .light {
+    background-color: white;
+    height: 12px;
+    width: 70px;
+    border-radius: 6px;
+    margin-left: 30px;
+    transform: translateY(10px);
+  }
+
+  .light-small {
+    background-color: white;
+    height: 12px;
+    width: 12px;
+    border-radius: 6px;
+    margin-left: 10px;
+    transform: translateY(10px);
+  }
+
+  .backpack {
+    height: 130px;
+    width: 50px;
+    border: 2px solid black;
+    border-radius: 20px 5px 5px 20px;
+    transform: translate(-125px, 225px);
+    z-index: 1;
+  }
+
+  .blue-bp {
+    background-color: blue;
+  }
+
+  .red-bp {
+    background-color: red;
+  }
+
+  .orangered-bp {
+    background-color: orangered;
+  }
+
+  .feet {
+    display: flex;
+    justify-content: end;
+    padding-left: 10px;
+    transform: translate(-10px, 0);
+    z-index: 3;
+  }
+
+  .feet>div {
+    border-radius: 0 0 10px 10px;
+    height: 90px;
+    width: 70px;
+  }
+
+  .blue-feet>div {
+    background-color: blue;
+  }
+
+  .red-feet>div {
+    background-color: red;
+  }
+
+  .orangered-feet>div {
+    background-color: orangered;
+  }
+
+  .foot-right {
+    transform: translateX(10px);
+    border-style: solid;
+    border-width: 0 2px 2px 2px;
+    rotate: 12deg;
+    transform: translate(10px, -28px);
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
+    z-index: 5;
+  }
+
+  .foot-left {
+    border-style: solid;
+    border-width: 0 2px 2px 2px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+    rotate: -20deg;
+    transform: translate(18px, -23px);
+    z-index: 2;
+  }
+</style>
+<body>
+  <main>
+    <div>
+      <div class="blue-bp backpack"></div>
+      <div class="blue-mb main-body">
+        <div class="helmet">
+          <div class="light"></div>
+          <div class="light-small"></div>
+        </div>
+      </div>
+      <div class="blue-feet feet">
+        <div class="foot-right"></div>
+        <div class="foot-left"></div>
+      </div>
+    </div>
+    <div>
+      <div class="red-bp backpack"></div>
+      <div class="red-mb main-body">
+        <div class="helmet">
+          <div class="light"></div>
+          <div class="light-small"></div>
+        </div>
+      </div>
+      <div class="red-feet feet">
+        <div class="foot-right"></div>
+        <div class="foot-left"></div>
+      </div>
+    </div>
+    <div>
+      <div class="orangered-bp backpack"></div>
+      <div class="orangered-mb main-body">
+        <div class="helmet">
+          <div class="light"></div>
+          <div class="light-small"></div>
+        </div>
+      </div>
+      <div class="orangered-feet feet">
+        <div class="foot-right"></div>
+        <div class="foot-left"></div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

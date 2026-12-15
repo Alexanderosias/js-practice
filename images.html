@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Images</title>
+</head>
+<style>
+  p {
+    margin: 0;
+  }
+
+  img {
+    width: 200px;
+    margin: 20px;
+  }
+
+  .cat-one {
+    border-radius: 20px;
+  }
+
+  .cat-two {
+    object-position: center;
+  }
+
+  .cat-three {
+    object-position: center;
+    border-radius: 50%;
+  }
+
+  input {
+    padding: 8px 10px;
+    font-size: 16px;
+    margin-right: 10px;
+  }
+
+  .default-search { 
+    border-radius: 4px;
+    border: 2px solid #b4b2b2;
+  }
+
+  .default-search:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+  }
+
+  .google-search {
+    margin-bottom: 10px;
+    width: 350px;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  }
+
+  .google-search:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+  }
+
+  .linkedin-search {
+    margin-top: 8px;
+    margin-bottom: 18px;
+    border: 2px solid rgb(97, 97, 97);
+    border-radius: 5px;
+    width: 360px;
+  }
+
+  .email {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: rgb(101, 101, 101);
+  }
+
+  .privacy {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: rgb(101, 101, 101);
+    margin-bottom: 20px;
+  }
+
+  .btn-agree {
+    background-color: rgb(54, 108, 255);
+    color: white;
+    border: none;
+    width: 380px; 
+    text-align: center;
+    border-radius: 23px;
+    padding: 15px 0;
+    font-size: 16px;
+    transition: background-color 0.15s;
+  }
+
+  .btn-agree:hover {
+    background-color: rgb(0, 80, 255);
+  }
+
+  .btn-agree:active {
+    background-color: rgb(0, 60, 200);
+  }
+</style>
+<body>
+  <img class="cat-one" src="images/vikingcat.jpg" alt="Viking Cat">
+  <img class="cat-two" src="images/vikingcat.jpg" alt="Viking Cat">
+  <img class="cat-three" src="images/vikingcat.jpg" alt="Viking Cat">
+<br>
+  <input class="default-search" type="text" placeholder="Search">
+  <input class="google-search" type="text" placeholder="Search Google or type a URL">
+  <br>
+  <p class="email">Email</p>
+  <input class="linkedin-search" type="email" placeholder="">
+  <p class="privacy">By clicking Agree & Join, you agree to the Privacy and Policy.</p>
+  <button class="btn-agree">Agree & Join</button>
+</body>
+</html>

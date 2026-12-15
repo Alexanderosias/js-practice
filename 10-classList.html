@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    button {
+      font-family: Arial;
+      font-weight: bold;
+      background-color: rgb(240 240 240);
+      padding: 10px 15px;
+      color: black;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+    }
+
+    .is-toggled {
+      background-color: black;
+      color: white;
+    }
+  </style>
+</head>
+<body class="theme-toggle">
+  <button class="js-button button1" onclick="
+    isToggled('button1');
+  ">Gaming</button>
+
+  <button class="js-button button2" onclick="
+    isToggled('button2');
+  ">Music</button>
+
+  <button class="js-button button3" onclick="
+    isToggled('button3');
+  ">Tech</button>
+
+  <script>
+    function isToggled(value) {
+      const button = document.querySelector(`.${value}`);
+      if (!button.classList.contains('is-toggled')) { 
+        turnOffPrevious();
+        button.classList.add('is-toggled');
+      } else {
+        button.classList.remove('is-toggled');
+      }
+    }
+
+    function turnOffPrevious() {
+      const previousButton = document.querySelector('.is-toggled');
+      if (previousButton) {
+        previousButton.classList.remove('is-toggled');
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day Predictor</title>
+</head>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+  }
+
+  input {
+    padding: 8px 10px;
+    font-size: 16px;
+    margin-right: 10px;
+  }
+
+  button {
+    padding: 8px 12px;
+    font-size: 14px;
+    background-color: rgb(0, 130, 0);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+  }
+
+  button:hover {
+    background-color: rgb(0, 100, 0);
+  }
+
+  button:active {
+    transform: translateY(2px);
+  }
+
+  #result {
+    margin-top: 20px;
+    font-size: 18px;
+    color: rgb(0, 130, 0);
+  }
+</style>
+<body>
+  <div>
+    <p>Enter the day today to predict the day tomorrow:</p>
+    <input type="text" id="dayInput" placeholder="Enter the current day">
+    <button onclick="predictNextDay()">Start Prediction</button>
+    <button onclick="clearResult()">Clear</button>
+   <p id="result"></p>
+  </div>
+
+  <script>
+    function clearResult() {
+      document.getElementById("result").innerHTML = "";
+      document.getElementById("dayInput").value = "";
+    }
+    function predictNextDay() {
+      let day = dayInput.value.trim().toLowerCase();
+      let expectedDay = document.getElementById("result");
+      if (day == "sunday") {
+        expectedDay.innerHTML = "Tomorrow is Monday";
+      }
+      else if (day == "monday") {
+        expectedDay.innerHTML = "Tomorrow is Tuesday";
+      }
+      else if (day == "tuesday") {
+        expectedDay.innerHTML = "Tomorrow is Wednesday";
+      }
+      else if (day == "wednesday") {
+        expectedDay.innerHTML = "Tomorrow is Thursday";
+      }
+      else if (day == "thursday") {
+        expectedDay.innerHTML = "Tomorrow is Friday";
+      }
+      else if (day == "friday") {
+        expectedDay.innerHTML = "Tomorrow is Saturday";
+      }
+      else if (day == "saturday") {
+        expectedDay.innerHTML = "Tomorrow is Sunday";
+      }
+      else {
+        expectedDay.innerHTML = "Please enter a valid day of the week.";
+      }
+
+    } 
+  </script>
+</body>
+</html>

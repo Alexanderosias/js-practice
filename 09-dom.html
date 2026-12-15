@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM</title>
+</head>
+<body>
+  <button onclick="clickMe()" class="click-me-btn">Click me</button>
+  <script>
+    function clickMe() {
+      const buttonClickMe = document.querySelector('.click-me-btn');
+      if (buttonClickMe.innerText === 'Click me') {
+        buttonClickMe.innerText = 'Clicked';
+      } else {
+        buttonClickMe.innerText = 'Click me'
+      }
+    };
+  </script>
+</body>
+</html>

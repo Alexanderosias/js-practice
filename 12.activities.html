@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activities</title>
+</head>
+<body>
+  <button onclick="load();" class="start">Start</button>
+  <button onclick="addToCart();">Add to Cart</button>
+  <p class="result"></p>
+  <div>
+    <button onclick="add();">Add</button>
+    <button onclick="remove();">Remove</button>
+  </div>
+  <script>
+    /*
+    const add = function () {
+        console.log(2 + 3);
+    };
+
+    function runTwice(fun) {
+      fun();
+      fun();
+    }
+
+    add();
+    runTwice(function() {console.log('12b');});
+    runTwice(add);
+    */
+
+    /*
+    function load() {
+      const button = document.querySelector('.start');
+      button.innerText = 'Loading...';
+
+      setTimeout(function() {
+        button.innerText = 'Finished';
+      }, 1000);
+    }
+    */
+    /*
+    let timeoutID;
+
+    function addToCart() {
+      const result = document.querySelector('.result');
+      result.innerHTML = 'Added';
+
+      clearTimeout(timeoutID);
+
+      timeoutID = setTimeout(function() {
+        result.innerHTML = '';
+      }, 2000);
+    }
+    */
+
+    let messages = 0;
+    let notificationId;
+
+    const notification = () => {
+      if (messages > 0) {
+        clearInterval(notificationId);
+        notificationId = setInterval(() => {
+          if (document.title === 'Activities') {
+            document.title = `(${messages}) New Messages`;
+          } else {
+            document.title = 'Activities';
+          }
+        }, 1000);
+      } else {
+        clearInterval(notificationId);
+        document.title = 'Activities';
+      }
+    }
+
+    const add = () => {
+      messages++;
+      notification();
+    }
+
+    const remove = () => {
+      if (messages > 0) {
+        messages--;
+      } 
+      notification();
+    }
+  </script>
+</body>
+</html>

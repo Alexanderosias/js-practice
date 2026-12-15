@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>buttons</title>
+</head>
+<style>
+  :root {
+    background-color: rgb(178, 230, 248);
+    padding-top: 20px;
+    box-sizing: border-box;
+    user-select: none;
+  }
+
+  p {
+    margin: 0;
+    font-size: 24px;
+  }
+
+  .hanger {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    height: 75px;
+    width: 60px;
+    background-color: rgba(3, 146, 3, 0.626);
+    border-radius: 40% 40% 0 0 ;
+    margin: auto;
+    padding-top: 12px;
+    box-sizing: border-box;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  }
+
+  .upper-hole {
+    background-color: rgb(178, 230, 248);
+    height: 18px; 
+    width: 20px;
+    border-radius: 10px 10px 0 0;
+  }
+
+  .lower-hole {
+    background-color: rgb(178, 230, 248);
+    width: 36px;
+    height: 36px;
+    border-radius: 18px;
+    transform: translateY(-4px);
+  }
+
+  .text-area {
+    background-color: rgba(255, 255, 255, 0.134);
+    width: 100%;
+    height: 25%; 
+    box-sizing: border-box;
+    padding: 0 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    border-radius: 2px;
+  }
+
+  .italic-text {
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 42px;
+    margin-bottom: 10px;
+  }
+
+  .model-num {
+    font-family: arial;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 25px;
+  }
+
+  .info {
+    font-family: arial;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    font-size: 18px;
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 600px;
+    width: 200px;
+    background-color: rgba(210, 221, 53, 0.8);
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    margin: auto;
+    padding: 20px;
+  }
+
+  .outlet {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(3, 146, 3, 0.626);
+    height: 100px;
+    width: 100%;
+    border-radius: 50px;
+    padding: 15px;
+    box-sizing: border-box;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    border: 2px solid rgba(0, 0, 0, 0.522);
+  }
+
+  .round-gray {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgba(52, 52, 52, 0.474);
+    height: 100%;
+    width: 100%;
+    border-radius: 45;
+    border-radius: 35px;
+    padding: 15px 10px;
+    box-sizing: border-box
+  }
+
+  .round-gray>div {
+    background-color: black;
+    height: 100%;
+    width: 10px;
+    border-radius: 2px;
+  }
+</style>
+<body>
+  <div class="hanger">
+    <div class="upper-hole"></div>
+    <div class="lower-hole"></div>
+  </div>
+  <div class="container">
+    <div class="text-area">
+      <p class="italic-text">TAILEE</p>
+      <p class="model-num">403085</p>
+      <div class="info">
+        <div>15A</div>
+        <div>125V</div>
+      </div>
+    </div>
+    <div class="outlet">
+      <div class="round-gray">
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+    <div class="outlet">
+      <div class="round-gray">
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+    <div class="outlet">
+      <div class="round-gray">
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

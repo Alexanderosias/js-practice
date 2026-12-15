@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+  <script>
+    /*
+    function checkArray (array) {
+      let stringIndex = -1;
+      for (let i = 0; i < array.length; i++) {
+        const index = array[i];
+        if (index === 'search') {
+          stringIndex = i;
+          break;
+        }
+      }
+      return stringIndex;
+    }
+
+    console.log(checkArray(['hello', 'world', 'search', 'good']));
+    console.log(checkArray(['not', 'found']));
+    console.log(checkArray(['hello', 'world', 'search', 'good', 'search']));
+    */
+    /*
+    function findIndex(array, word) {
+      let result = -1;
+      for (let i = 0; i < array.length; i++) {
+        const value = array[i];
+        if (value === word) {
+          result = i;
+          break;
+        }
+      }
+      return result;
+    }
+
+    console.log(findIndex(['green', 'red', 'blue', 'red'], 'red'));
+    console.log(findIndex(['green', 'red', 'blue', 'red'], 'yellow'));
+    */
+    /*
+    function removeEggs(foods) {
+      const result = [];
+      const foodCopy = foods.slice();
+      const reversedFood = foodCopy.reverse();
+      let eggsRemoved = 0;
+      for (let i = 0; i < reversedFood.length; i++) {
+        const value = reversedFood[i];
+        if (value === 'egg' && eggsRemoved < 2) {
+          eggsRemoved++;
+          continue;
+        }
+        result.push(value);
+      }
+      return result.reverse();
+    }
+
+    const foods = ['egg', 'apple', 'egg', 'egg', 'ham'];
+    console.log(removeEggs(['egg', 'apple', 'egg', 'egg', 'ham']));
+    console.log(removeEggs(foods));
+    console.log(foods);
+    */
+    /*
+    for (let i = 1; i <= 20; i++) {
+      if (i % 3 === 0 && i % 5 === 0) {
+        console.log('FizzBuzz');
+      } else if (i % 3 === 0) {
+        console.log('Fizz');
+      } else if (i % 5 === 0) {
+        console.log('Buzz');  
+      } else {
+        console.log(i);
+      }
+    }
+    */
+
+    function findIndex(array, word) {
+      for (let i = 0; i < array.length; i++) {
+        if (array[i] === word) {
+          return i;
+        }
+      }
+      return -1;
+    }
+
+    function unique(array) {
+      let result = [];
+      
+      for (let i = 0; i < array.length; i++) { 
+        const word = array[i];
+
+        if (findIndex(result, word) === -1) {
+          result.push(array[i]);
+        }
+      }
+      return result;
+    }
+
+    console.log(unique(['green', 'red', 'blue', 'red']));
+    console.log(unique(['green', 'red', 'blue', 'red']));
+  </script>
+</body>
+</html>

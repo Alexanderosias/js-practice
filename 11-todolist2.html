@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    body {
+      font-family: Arial;
+    }
+  </style>
+</head>
+<body>
+  <p>Todo List 2</p>
+  <input placeholder="Todo name" class="input"></input>
+  <button onclick="todoListFun();">Add</button>
+  <div class="js-todo-list"></div>
+  <script>
+    const todoList = [];
+    
+    reloadHTML();
+
+    function todoListFun() {
+      const inputElement = document.querySelector('.input');
+      const inputValue = inputElement.value;
+
+      todoList.push(inputValue);
+      reloadHTML();
+      inputElement.value = '';
+    }
+
+    function reloadHTML() {
+      let todoListHTML = '';
+
+      for (let i = 0; i < todoList.length; i++) {
+        const value = todoList[i];
+        const html = `<p>${value}</p>`;
+        todoListHTML += html;
+      }
+
+      document.querySelector('.js-todo-list').innerHTML = todoListHTML;
+    }
+    
+  </script>
+</body>
+</html>

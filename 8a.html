@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>8a</title>
+</head>
+<body>
+  <script>
+    // function comparePrice (product1, product2) {
+    //   if (product1.price > product2.price) {
+    //     return product2;
+    //   } else {
+    //     return product1;
+    //   }
+    // };
+
+    function isSameProduct (product1, product2) {
+      if (product1.name === product2.name && product1.price === product2.price) {
+        return true;
+      } else {
+        return false;
+      }
+    };
+    
+    const product1 = {
+      name: 'basketball',
+      price: 2595
+    };
+
+    const product2 = {
+      name: 'basketball',
+      price: 2595
+    };
+
+
+    const product3 = product1;
+    const product4 = product2;
+
+    console.log('Good Morning'.toLowerCase());
+    console.log('Hindi na po mauulit. '.repeat(2));
+    console.log(isSameProduct(product3, product4));
+  </script>
+</body>
+</html>
